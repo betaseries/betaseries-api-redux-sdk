@@ -1,6 +1,6 @@
 {
   "name": "betaseries-api-redux-sdk",
-  "version": "1.12.74",
+  "version": "1.12.75",
   "license": "MIT",
   "main": "index.js",
   "scripts": {
